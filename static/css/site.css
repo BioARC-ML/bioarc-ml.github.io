@@ -30,3 +30,4 @@ code, pre, .mono { font-family: 'Source Code Pro', Menlo, monospace; }
 .member .af { font-size: .88rem; }
 .team .member .ini { display: grid; place-items: center; width: 84px; height: 84px; margin: 0 auto .5rem; border-radius: 50%; background: var(--grad); color: #fff; font-family: 'Google Sans', sans-serif; font-weight: 700; font-size: 1.5rem; }
 .is-soon { opacity: .55; pointer-events: none; }
+.sec-kicker { color: var(--green) !important; }
