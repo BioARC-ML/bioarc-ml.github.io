@@ -1,0 +1,42 @@
+BioARC: Biology-Guided Adaptive Recursion with Conformal Risk Control
+
+Copyright (c) 2026 Koushik Howlader, Ibne Farabi Shihab, Tirtho Roy,
+Md Tauhidul Islam and Wei Le. All rights reserved.
+
+1. Paper, text, figures, tables and results
+
+The paper (static/paper/BioARC.pdf), the text of this website, and all
+figures, tables and results in this repository are licensed under the
+Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
+International License (CC BY-NC-ND 4.0):
+https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+
+You may copy and redistribute this material unchanged, in any medium or
+format, for non-commercial purposes, provided you give appropriate credit
+by citing the work as given in README.md. You may not distribute adapted
+or modified material, and you may not use the material commercially,
+without prior written permission from the authors. Rights not expressly
+granted here are reserved by the authors.
+
+2. First disclosure
+
+The BioARC method, as described in the paper, was conceived and developed
+by the authors above and first publicly disclosed on 8 December 2026. The
+SHA-256 digest of the disclosed paper is
+
+  d77f04a56167029c937b74eeaf77fae684e395c9d5ba12413774d0a5fd74b81b  BioARC.pdf
+
+Using or presenting the method, its results or its figures without citing
+this work is plagiarism. Copying the text or figures beyond this license
+infringes the authors' copyright.
+
+3. Page template
+
+The HTML, CSS and JavaScript layout is adapted from the Academic Project
+Page Template (https://github.com/eliahuhorwitz/Academic-project-page-template),
+itself adapted from Nerfies (https://nerfies.github.io), and remains
+available under the Creative Commons Attribution-ShareAlike 4.0
+International License (CC BY-SA 4.0). Font Awesome and Bulma keep their
+own licenses.
+
+Contact: Koushik Howlader, howlader@iastate.edu (corresponding author).

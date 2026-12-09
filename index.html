@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12324a">
+  <title>BioARC: Biology-Guided Adaptive Recursion with Conformal Risk Control</title>
+  <meta name="description" content="BioARC certifies early exit in recursive single-cell and multi-omics transformers with conformal risk control calibrated on donors, pools or patients. First publicly disclosed by its authors on 8 December 2026.">
+  <meta name="author" content="Koushik Howlader, Ibne Farabi Shihab, Tirtho Roy, Md Tauhidul Islam, Wei Le">
+  <meta name="copyright" content="© 2026 Koushik Howlader, Ibne Farabi Shihab, Tirtho Roy, Md Tauhidul Islam, Wei Le. All rights reserved.">
+  <meta name="citation_title" content="BioARC: Biology-Guided Adaptive Recursion with Conformal Risk Control">
+  <meta name="citation_author" content="Howlader, Koushik">
+  <meta name="citation_author" content="Shihab, Ibne Farabi">
+  <meta name="citation_author" content="Roy, Tirtho">
+  <meta name="citation_author" content="Islam, Md Tauhidul">
+  <meta name="citation_author" content="Le, Wei">
+  <meta name="citation_publication_date" content="2026/12/08">
+  <meta name="citation_pdf_url" content="https://bioarc-ml.github.io/static/paper/BioARC.pdf">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="BioARC: Biology-Guided Adaptive Recursion with Conformal Risk Control">
+  <meta property="og:description" content="Certified early exit for recursive single-cell transformers: a guarantee on harmful exits for a new donor, pool or patient.">
+  <meta property="og:image" content="https://bioarc-ml.github.io/static/images/overview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans:400,500,700|Noto+Sans:400,600,700|Source+Code+Pro:500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+  <link rel="stylesheet" href="static/css/page.css">
+  <link rel="stylesheet" href="static/css/extras.css">
+  <link rel="stylesheet" href="static/css/site.css?v=1">
+  <script defer src="static/js/fontawesome.all.min.js"></script>
+</head>
+<body>
+
+<nav class="vb-nav" aria-label="Sections">
+  <div class="inner">
+    <a class="brand" href="#top">BioARC</a>
+    <div class="links">
+      <a href="#tldr">TL;DR</a>
+      <a href="#method">Method</a>
+      <a href="#results">Results</a>
+      <a href="#case">Case study</a>
+      <a href="#abstract">Abstract</a>
+      <a href="#BibTeX">BibTeX</a>
+      <a href="#team">Team</a>
+      <a href="#copyright">Copyright</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero vb-hero" id="top">
+  <div class="hero-body">
+    <div class="container is-max-desktop has-text-centered">
+      <div class="badge-row">
+        <span class="pill ws"><i class="fas fa-dna"></i> Single-cell &middot; multi-omics</span>
+        <span class="pill pos"><i class="fas fa-shield-alt"></i> Conformal risk control</span>
+        <span class="pill cr"><i class="far fa-copyright"></i> First disclosed 8 Dec 2026</span>
+      </div>
+      <h1 class="title is-1 publication-title"><span class="grad-text">BioARC</span>: Biology-Guided Adaptive Recursion with Conformal Risk Control</h1>
+      <p class="tagline">Stop a recursive single-cell model early, and know how many correct calls the early stop can cost on a new donor.</p>
+
+      <div class="publication-authors">
+        <div class="author-list">
+          <span class="author-block">Koushik Howlader<sup>1,*</sup></span>
+          <span class="author-block">Ibne Farabi Shihab<sup>2</sup></span>
+          <span class="author-block"><a href="https://tirtho149.github.io/" target="_blank" rel="noopener">Tirtho Roy</a><sup>3</sup></span>
+          <span class="author-block">Md Tauhidul Islam<sup>4</sup></span>
+          <span class="author-block">Wei Le<sup>1</sup></span>
+        </div>
+      </div>
+      <div class="affils"><sup>1</sup>Department of Computer Science, Iowa State University &nbsp; <sup>2</sup>BRAC University, Dhaka, Bangladesh &nbsp; <sup>3</sup>Iowa State University &nbsp; <sup>4</sup>Department of Radiation Oncology, Stanford University<br><sup>*</sup>Corresponding author: howlader@iastate.edu</div>
+
+      <div class="publication-links">
+        <span class="link-block"><a href="static/paper/BioARC.pdf" target="_blank" rel="noopener" class="button is-normal is-rounded is-dark"><span class="icon"><i class="fas fa-file-pdf"></i></span><span>Paper (PDF)</span></a></span>
+        <span class="link-block"><a class="button is-normal is-rounded is-dark is-soon" aria-disabled="true"><span class="icon"><i class="fab fa-github"></i></span><span>Code (soon)</span></a></span>
+        <span class="link-block"><a href="https://efficient-biomor.github.io/" target="_blank" rel="noopener" class="button is-normal is-rounded is-dark"><span class="icon"><i class="fas fa-project-diagram"></i></span><span>bioMoR</span></a></span>
+        <span class="link-block"><a href="#BibTeX" class="button is-normal is-rounded is-dark"><span class="icon"><i class="fas fa-quote-right"></i></span><span>BibTeX</span></a></span>
+      </div>
+
+      <div class="stat-strip">
+        <div class="stat"><div class="num">17%</div><div class="lbl">fewer measured FLOPs than bioMoR at fixed depth, 14 datasets</div></div>
+        <div class="stat"><div class="num">2.5</div><div class="lbl">of 4 recursion passes on average</div></div>
+        <div class="stat"><div class="num">12/14</div><div class="lbl">datasets where macro-F1 matches bioMoR within 0.5 points or exceeds it</div></div>
+        <div class="stat"><div class="num">2.0%</div><div class="lbl">harmful exits on 14 untouched OneK1K pools, target 5%</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TL;DR -->
+<section class="section is-tint" id="tldr">
+  <div class="container reveal">
+    <div class="tldr-card">
+      <div class="hd"><i class="fas fa-lightbulb"></i> Why certify early exit?</div>
+      <div class="bd">
+        <p>Recursive transformers such as bioMoR reuse one block across passes, so a cell can stop once its prediction has settled. bioMoR either runs every pass or lets a learned router choose token depth. Neither choice bounds the errors that stopping early adds for a new donor.</p>
+        <p>Cells from one donor share genotype, handling and sequencing batch, so a guarantee for a new donor has to treat donors, pools or patients as the exchangeable units. Predictions can also reverse across passes: a cell can be right after pass 1, wrong after pass 2 and right again at full depth.</p>
+        <p class="key"><b class="k">TL;DR</b>BioARC calibrates one exit threshold by <b>conformal risk control on units</b>, over a <b>monotone envelope</b> of the harmful-exit fraction. The expected harm on a new unit stays below the chosen level, even when predictions reverse.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Method -->
+<section class="section" id="method">
+  <div class="container reveal">
+    <div class="sec-head"><span class="sec-kicker">Method</span><h2 class="title is-3">From a margin to a certified exit</h2></div>
+    <div class="fig-card">
+      <img class="zoomable" src="static/images/overview.png" alt="Figure 1: overview of BioARC. bioMoR reads out class probabilities after each pass; a sample exits once its margin exceeds a threshold; the threshold is certified on donors, pools or patients through a monotone envelope of harmful exits.">
+      <p class="description"><b>Figure 1.</b> A sample exits once its pass margin exceeds <i>t&#770;</i>. The threshold is certified overall and, for one-sample units, within classes, on held-out units at a risk level learned on the validation split. Click to zoom.</p>
+    </div>
+    <div class="formula">
+      <div class="eq"><i>H<sub>i</sub></i>(<i>t</i>) = (1/<i>m<sub>i</sub></i>) &sum;<sub><i>k</i></sub> 1[ &exist; <i>j</i> &lt; <i>K</i> : <i>s<sub>j</sub></i>(<i>x<sub>ik</sub></i>) &gt; <i>t</i>, <i>&ycirc;<sub>j</sub></i> &ne; <i>y<sub>ik</sub></i>, <i>f</i>(<i>x<sub>ik</sub></i>) = <i>y<sub>ik</sub></i> ]</div>
+      <p><b>Harmful exit.</b> An exit at pass <i>j</i> is harmful when the early call is wrong and the model's own full-depth call is right, so only the errors that stopping early adds are counted.</p>
+      <p><b>Certificate.</b> <i>t&#770;</i> is the smallest grid value with (&sum;<sub><i>i</i></sub> <i>H<sub>i</sub></i>(<i>t</i>) + 1)/(<i>n</i> + 1) &le; &alpha;. Under unit exchangeability, E[<i>L</i><sub><i>n</i>+1</sub>(<i>t&#770;</i>)] &le; &alpha;. A 5% certificate needs at least 19 units; with none valid, BioARC switches the exit check off.</p>
+    </div>
+    <div class="req">
+      <div class="r"><span class="n">i</span><b>Calibration unit</b><p>Donors, pools or patients are the exchangeable units.</p></div>
+      <div class="r"><span class="n">ii</span><b>Prediction reversals</b><p>The envelope makes the loss monotone in the threshold.</p></div>
+      <div class="r"><span class="n">iii</span><b>Few units</b><p>Tens of pools, not thousands of cells, set the minimum level.</p></div>
+      <div class="r"><span class="n">iv</span><b>Rare populations</b><p>A class-conditional certificate covers every class with enough units.</p></div>
+      <div class="r"><span class="n">v</span><b>Runtime value</b><p>Real early termination with active-cell compaction turns FLOPs into latency.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Results -->
+<section class="section is-tint" id="results">
+  <div class="container reveal">
+    <div class="sec-head"><span class="sec-kicker">Results</span><h2 class="title is-3">Fewer passes, the same macro-F1</h2></div>
+    <p class="same">Under bioMoR's 5-fold protocol on its 14 datasets, BioARC stops after 2.5 of 4 passes on average, uses 17% fewer measured FLOPs (up to 41% on one dataset) and has 1.07&times; lower batch-1 latency than bioMoR at fixed depth. Harmful exits average 0.55%. The figures show the six datasets with the largest gain; the paper reports all 14.</p>
+    <div class="fig-pair">
+      <div class="fig-card"><img class="zoomable" src="static/images/fa_efficiency_six.png" alt="Harm against FLOPs and batch-1 speed-up on six datasets"><p class="description"><b>Harm and speed-up.</b> (a) Harm against FLOPs, 5-fold means. (b) Batch-1 speed-up with real early termination.</p></div>
+      <div class="fig-card"><img class="zoomable" src="static/images/fa_external_six.png" alt="FLOPs saved by external early-exit rules on six datasets"><p class="description"><b>External early-exit rules.</b> FLOPs saved against bioMoR, 5-fold means; red marks harm above &alpha; in a fold.</p></div>
+      <div class="fig-card"><img class="zoomable" src="static/images/fa_exits_six.png" alt="Share of samples exiting after each pass on six datasets"><p class="description"><b>Where samples exit.</b> Share of samples exiting after each pass (5 folds pooled), with mean passes.</p></div>
+      <div class="fig-card"><img class="zoomable" src="static/images/fa_classes_six.png" alt="Pass-1 exit share by class on six datasets"><p class="description"><b>Pass-1 exit share by class.</b> One point per class, sized by frequency; open points: classes below 5%.</p></div>
+    </div>
+    <div class="fig-pair" style="margin-top:1.2rem">
+      <div class="fig-card"><img class="zoomable" src="static/images/f5_timing.png" alt="Harmful exits against FLOPs on OneK1K test pools"><p class="description"><b>OneK1K, 981 donors in 75 pools.</b> The protocol was frozen before training. On 14 untouched pools, harm is 2.0% against a 5% target, with 1.36&times; lower latency than the same backbone at fixed depth.</p></div>
+      <div class="fig-card"><img class="zoomable" src="static/images/f6_traces.png" alt="Exit flow of OneK1K test cells through the passes"><p class="description"><b>Exit flow on OneK1K.</b> Test cells at the certified threshold; green cells exit, gold cells continue.</p></div>
+    </div>
+    <div class="takeaway"><span class="icon"><i class="fas fa-lightbulb"></i></span><span>On OneK1K with the frozen backbone at a 5% level, thresholds calibrated on cells or on donors exceed the target on new pools, while pool-level calibration stays within it. The unit of calibration decides whether the guarantee holds.</span></div>
+  </div>
+</section>
+
+<!-- Case study -->
+<section class="section" id="case">
+  <div class="container reveal">
+    <div class="sec-head"><span class="sec-kicker">Biology</span><h2 class="title is-3">Case study: Segerstolpe pancreas</h2></div>
+    <div class="fig-card" style="max-width:640px;margin:0 auto">
+      <img class="zoomable" src="static/images/case_sankey_segerstolpe_col.png" alt="Segerstolpe evaluation cells by cell type and BioARC exit pass, and genes kept for later passes">
+      <p class="description"><b>Segerstolpe, fold 0.</b> (a) Evaluation cells by type and BioARC exit pass. (b) Delta cells: genes kept for later passes by bioMoR's router and by BioARC.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Abstract -->
+<section class="section is-tint" id="abstract">
+  <div class="container reveal">
+    <div class="sec-head"><span class="sec-kicker">Paper</span><h2 class="title is-3">Abstract</h2></div>
+    <div class="prose has-text-justified"><p>Recursive transformers for single-cell and multi-omics data reuse one block across passes, so a sample can stop once its prediction has settled. The biology-guided mixture of recursions bioMoR either runs every pass or lets a learned router decide token depth, and neither configuration bounds the errors that stopping early adds for a new donor. We introduce BioARC, which certifies early exit in bioMoR by conformal risk control calibrated on exchangeable units: cells or patients on bioMoR's datasets, which release no donor identifiers, and whole sequencing pools on OneK1K. BioARC bounds a monotone envelope of the harmful-exit fraction, so the guarantee holds when predictions reverse across passes. When the unit is one sample, BioARC also certifies this envelope within every class that has enough calibration units; smaller classes are covered only by the overall bound. The risk level and the backbone, either a frozen bioMoR or bioMoR trained with a loss at every pass, are learned on bioMoR's validation split before the certificate is computed. Under bioMoR's 5-fold protocol on its 14 datasets, BioARC stops after 2.5 of 4 passes on average, uses 17% fewer measured floating-point operations (FLOPs), up to 41% on one dataset, and has 1.07&times; lower mean batch-1 latency than bioMoR at fixed depth. Harmful exits average 0.55%. BioARC matches the macro-F1 of bioMoR at fixed depth within 0.5 points or exceeds it on 12 of 14 datasets. OneK1K contains 981 donors in 75 sequencing pools, and its protocol was frozen before training. On 14 untouched OneK1K pools, BioARC has 2.0% harmful exits against a 5% target and 1.36&times; lower latency than the same backbone at fixed depth.</p></div>
+  </div>
+</section>
+
+<!-- BibTeX -->
+<section class="section" id="BibTeX">
+  <div class="container reveal">
+    <div class="sec-head"><span class="sec-kicker">Cite</span><h2 class="title is-3">BibTeX</h2></div>
+    <p class="bib-status">Preprint, first publicly disclosed on 8 December 2026. Please cite this work whenever you use or build on BioARC.</p>
+    <div class="bib-wrap">
+      <button class="copy-btn" type="button" data-copy="bibtex"><i class="far fa-copy"></i> Copy</button>
+      <pre><code id="bibtex">@misc{howlader2026bioarc,
+  title        = {{BioARC}: Biology-Guided Adaptive Recursion with
+                  Conformal Risk Control},
+  author       = {Howlader, Koushik and Shihab, Ibne Farabi and
+                  Roy, Tirtho and Islam, Md Tauhidul and Le, Wei},
+  year         = {2026},
+  month        = dec,
+  howpublished = {\url{https://bioarc-ml.github.io/}},
+  note         = {Preprint, first disclosed 8 December 2026}
+}</code></pre>
+    </div>
+  </div>
+</section>
+
+<!-- Team -->
+<section class="section is-tint" id="team">
+  <div class="container reveal">
+    <div class="sec-head"><span class="sec-kicker">People</span><h2 class="title is-3">Team</h2></div>
+    <div class="team">
+      <div class="member"><div class="ini">KH</div><div class="nm">Koushik Howlader</div><div class="af">Iowa State University</div><div class="role">Corresponding author</div></div>
+      <div class="member"><div class="ini">IFS</div><div class="nm">Ibne Farabi Shihab</div><div class="af">BRAC University, Bangladesh</div></div>
+      <div class="member"><a href="https://tirtho149.github.io/" target="_blank" rel="noopener"><div class="ini">TR</div><div class="nm">Tirtho Roy</div></a><div class="af">Iowa State University</div></div>
+      <div class="member"><div class="ini">MTI</div><div class="nm">Md Tauhidul Islam</div><div class="af">Stanford University</div></div>
+      <div class="member"><div class="ini">WL</div><div class="nm">Wei Le</div><div class="af">Iowa State University</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Copyright and priority -->
+<section class="section" id="copyright">
+  <div class="container reveal">
+    <div class="sec-head"><span class="sec-kicker">Legal</span><h2 class="title is-3">Copyright and first disclosure</h2></div>
+    <div class="legal">
+      <h3><i class="far fa-copyright"></i> &copy; 2026 Koushik Howlader, Ibne Farabi Shihab, Tirtho Roy, Md Tauhidul Islam and Wei Le. All rights reserved.</h3>
+      <p><b>Original work.</b> BioARC was conceived, developed and first publicly disclosed by the authors above on <b>8 December 2026</b>. The disclosure covers:</p>
+      <ul>
+        <li>a conformal risk certificate for early exit in recursive single-cell and multi-omics transformers, calibrated on donors, sequencing pools or patients as the exchangeable units;</li>
+        <li>the monotone envelope of the harmful-exit fraction, which keeps the guarantee valid when predictions reverse across passes;</li>
+        <li>the class-conditional certificate, the validation-learned risk level and backbone, and the switch-off rule.</li>
+      </ul>
+      <p>To our knowledge, no earlier work certifies early exit at the donor or pool level for single-cell models. This page, the git history of its repository and the SHA-256 digest of the disclosed paper form a dated public record:</p>
+      <p><span class="hash">BioARC.pdf &nbsp; SHA-256 d77f04a56167029c937b74eeaf77fae684e395c9d5ba12413774d0a5fd74b81b</span></p>
+      <p><b>Use.</b> The paper, text, figures, tables and results are licensed under <a rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank">CC BY-NC-ND 4.0</a>: you may share them unchanged, with credit, for non-commercial purposes. Any adaptation, commercial use or redistribution of modified material needs written permission from the authors. Presenting the method, its results or its figures without citing this work is plagiarism, and copying the text or figures beyond the license infringes the authors' copyright. We will pursue misuse through the publisher, the institution or the platform concerned. Report suspected misuse to the corresponding author.</p>
+      <a class="cc-badge" rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank"><img alt="CC BY-NC-ND 4.0" src="https://licensebuttons.net/l/by-nc-nd/4.0/88x31.png"></a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="content has-text-centered">
+      <p class="foot-legal">&copy; 2026 The BioARC authors. All rights reserved. Content licensed under <a rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank">CC BY-NC-ND 4.0</a>; see <a href="https://github.com/BioARC-ML/bioarc-ml.github.io/blob/main/LICENSE" target="_blank" rel="noopener">LICENSE</a>.</p>
+      <p>Page layout from the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener">Academic Project Page Template</a>, adapted from <a href="https://nerfies.github.io" target="_blank" rel="noopener">Nerfies</a>, under <a href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="static/js/ui.js"></script>
+</body>
+</html>
